@@ -15,7 +15,7 @@ families, ten crystal/gem families, sixteen ingot/raw-metal pairs, Star Glass
 and six planet sands. [Open its local gallery](crystals-amethyst-style-v2/review.html).
 The historic showcase/hash roster below is preserved, not silently rewritten.
 Current gameplay and jar information lives on
-[Docs](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/crystal-material-update-1.21.1.md).
+[Docs](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/crystal-material-update-1.21.1.md).
 
 Open `showcases/ZeroG_Full_Collection_1_21_1.bbmodel` in Blockbench. The Outliner groups the collection by use. Each individual model remains available in its source folder; use those projects to play their original animation clips. The combined catalogue intentionally has no animation clips: playing hundreds of entity animations together would not be a meaningful fit test.
 

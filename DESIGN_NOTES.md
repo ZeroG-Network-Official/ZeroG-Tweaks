@@ -2,9 +2,9 @@
 
 Blockbench projects, texture studies, concepts, sheets and the HTML collection
 are preserved here. Documentation/gallery and development jars are on
-[Docs](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Docs);
+[Docs](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Docs);
 gameplay/runtime resources are on
-[1.21.x](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/1.21.x).
+[1.21.x](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/1.21.x).
 This branch has an independent root, never merged with code or Docs.
 
 The collection's original 1,381-entry hash roster remains a historical snapshot.

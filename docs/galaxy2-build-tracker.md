@@ -4,12 +4,12 @@
 > Frozen Outpost now have authored runtime structures. Frozen Outpost's missing
 > frozen-wasteland biome eligibility is repaired in the generator and runtime;
 > ordinary seed-zero `g2_p4` inspection confirms a natural start and its chest.
-> See [current Frozen Outpost evidence](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/frozen-wasteland-route-fix-2026-10-11.md).
+> See [current Frozen Outpost evidence](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/frozen-wasteland-route-fix-2026-10-11.md).
 > Impact Site now has two authored barren-world crater variants with the existing
-> Stardust loot table; see [current evidence](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/impact-site-2026-10-11.md).
+> Stardust loot table; see [current evidence](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/impact-site-2026-10-11.md).
 > Buried Observatory now has two dedicated desert observation-room variants using
 > the existing Star Map Fragment loot table. Hidden coordinates/story rules are
-> not invented; [current evidence](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/buried-observatory-2026-10-11.md).
+> not invented; [current evidence](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/buried-observatory-2026-10-11.md).
 > The two dedicated wasteland structures still missing are Sunken Relay
 > and Sunken Lab. Historical counts and unchecked
 > boxes below are not a current certification. Broad seeds and client approval
@@ -22,7 +22,7 @@
 > Prism Spire is now the first authored wasteland ruin: editable generator and
 > layout in [wasteland-ruins](wasteland-ruins/README.md). Its isolated/natural
 > verification and delivery are recorded separately in
-> [Docs](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/prism-spire-2026-10-08.md).
+> [Docs](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/prism-spire-2026-10-08.md).
 > Six other wasteland ruins and the missing signature mobs remain pending.
 > Story text and hidden coordinates are not invented to close tracker gaps.
 

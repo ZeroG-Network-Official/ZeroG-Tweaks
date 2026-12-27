@@ -9,7 +9,7 @@ included alongside this brief. Twelve GLSL compile/link configurations passed;
 the pack was installed locally with shaders disabled. The full PBR overlay and
 realistic shader system described below remain unfinished and GPU-untested.
 Original rendering source belongs on the code branch:
-https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/1.21.x/tools/graphics/zero-g-atmosphere
+https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/1.21.x/tools/graphics/zero-g-atmosphere
 
 ## Ownership boundary
 

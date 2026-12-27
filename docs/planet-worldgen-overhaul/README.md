@@ -17,5 +17,5 @@ Blockbench character models. Settlement interiors contain beds, native job block
 themed crop farms, gardens and miniature-bee hives. No Star Glass dome material.
 Client visual fit and the new connected-glass shader compatibility await review.
 
-[Current illustrated field guide](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/planet-generation-1.0.6.md)
-· [Preserved full Blockbench collection](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1).
+[Current illustrated field guide](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/planet-generation-1.0.6.md)
+· [Preserved full Blockbench collection](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1).

@@ -1,6 +1,6 @@
 # ZeroG 1.21.1 — illustrated collection guide
 
-This update continues the [approved Tidewraith branch](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/codex/tidewraith-approved-mobs), combining the complete local design collection with tested equipment and Tidewraith Java integration. It is a development update, not a complete gameplay release. Images below are preserved design sheets and software previews, not Minecraft screenshots.
+This update continues the [approved Tidewraith branch](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/codex/tidewraith-approved-mobs), combining the complete local design collection with tested equipment and Tidewraith Java integration. It is a development update, not a complete gameplay release. Images below are preserved design sheets and software previews, not Minecraft screenshots.
 
 ## What is included
 
