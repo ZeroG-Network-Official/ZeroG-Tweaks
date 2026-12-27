@@ -17,7 +17,7 @@ param(
     [switch]$Design
 )
 $ErrorActionPreference = 'Continue'   # git/gh print progress on stderr; failures are checked below
-$Repo = 'https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks'
+$Repo = 'https://github.com/ZeroG-Network-Official/ZeroG-Tweaks'
 $GhAccount = 'ZeroG-Network'
 $missing = @()
 
@@ -55,13 +55,15 @@ $zerogConfig = Join-Path $HOME '.gitconfig-zerog'
 git config --file $zerogConfig user.name 'MrWhiteFlamesYT'
 git config --file $zerogConfig user.email 'popmaster124@gmail.com'
 $includes = @(& cmd /c 'git config --global --get-regexp ^^includeif\. 2>nul')
-foreach ($pattern in @('hasconfig:remote.*.url:https://github.com/ZeroG-Network-PTY-LTD/**',
+foreach ($pattern in @('hasconfig:remote.*.url:https://github.com/ZeroG-Network-Official/**',
+                       'hasconfig:remote.*.url:git@github.com:ZeroG-Network-Official/**',
+                       'hasconfig:remote.*.url:https://github.com/ZeroG-Network-PTY-LTD/**',
                        'hasconfig:remote.*.url:git@github.com:ZeroG-Network-PTY-LTD/**')) {
     if (-not ($includes -match [regex]::Escape($pattern))) {
         git config --global --add "includeIf.$pattern.path" '~/.gitconfig-zerog'
     }
 }
-Write-Host 'Commits in ZeroG-Network-PTY-LTD repos will show MrWhiteFlamesYT.'
+Write-Host 'Commits in ZeroG-Network-Official repos will show MrWhiteFlamesYT.'
 
 # ---- 3. GitHub CLI account -----------------------------------------------------------------------------------------------
 Step "GitHub CLI account ($GhAccount)"

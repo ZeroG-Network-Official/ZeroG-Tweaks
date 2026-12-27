@@ -8,7 +8,7 @@ the Concord Vault.
 Open PowerShell on the new PC and run:
 
 ```powershell
-iwr https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/1.21.x/tools/dev/setup-main-pc.ps1 -OutFile $env:TEMP\zg-setup.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\zg-setup.ps1 -Design
+iwr https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/1.21.x/tools/dev/setup-main-pc.ps1 -OutFile $env:TEMP\zg-setup.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\zg-setup.ps1 -Design
 ```
 
 The script first lists anything missing (Git, GitHub CLI, Python, Java 21) with the `winget` command to install it;
