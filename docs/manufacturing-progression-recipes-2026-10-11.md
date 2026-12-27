@@ -31,7 +31,7 @@ Steps mean the existing tool-profile level minus four: Nullifite 1, Ferrox 2, Mo
 
 Star Glass is used only at selected steps above step 1. The earlier baseline remains unchanged. Armour/smithing, tools, gates, machine processing jobs and stored inventories are untouched. Machines that already require these casings inherit the new casing costs; their own recipe patterns are unchanged. Additional recipe families can be updated later without turning every ingredient into a cog/plate requirement.
 
-Original sprites: [component artwork](manufacturing-components-2026-10-11.md). The initial pending-fabrication note there is historical and superseded by this follow-up. Editable recipe source/data: [Design](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/manufacturing-components).
+Original sprites: [component artwork](manufacturing-components-2026-10-11.md). The initial pending-fabrication note there is historical and superseded by this follow-up. Editable recipe source/data: [Design](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/manufacturing-components).
 
 ## Verification and delivery
 

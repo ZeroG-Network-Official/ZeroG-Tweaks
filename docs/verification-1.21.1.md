@@ -75,7 +75,7 @@ files. The write flag is `--import-approved`; do not use it to bypass a new lice
 or art approval decision; import also requires --receipt pointing into Docs.
 This project records its accepted noncanonical
 Blockbench-format and unverified reference-art licence exceptions in the
-[import receipt](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/runtime-tidewraith-import-receipt.json).
+[import receipt](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/runtime-tidewraith-import-receipt.json).
 
 ## Not yet verified or implemented
 
@@ -83,4 +83,4 @@ No claim of in-world visual approval, exhaustive animation/clipping checks,
 multiplayer compatibility or final balance. The new HD armour geometry is not
 mapped onto the worn Java renderer. Bees remain design-only here; natural mob
 spawns, campaign boss phases/loot, multiblock formation and functional machine
-GUIs/processing are unfinished. See the [runtime review](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md).
+GUIs/processing are unfinished. See the [runtime review](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md).

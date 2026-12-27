@@ -12,7 +12,7 @@ For an authorized creative inspection: `/execute in zerog_tweaks:eidolon run loc
 
 The repository explicitly permits building Frozen Outpost as a Concord ruin but has no approved story text. Logs, quest writing and dialogue remain pending. Dedicated Sunken Relay, Buried Observatory, Sunken Lab and Impact Site structures are still missing; existing Observatory mine loot is not a dedicated building.
 
-Editable source: [Design generator and layout notes](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/frozen-outpost.md). Eight-rotation gameplay checks use actual containers and loot, not just a model or loot-file existence check. Natural-world rarity, broad seeds and client appearance are separate from that focused regression.
+Editable source: [Design generator and layout notes](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/frozen-outpost.md). Eight-rotation gameplay checks use actual containers and loot, not just a model or loot-file existence check. Natural-world rarity, broad seeds and client appearance are separate from that focused regression.
 
 ## Test receipt
 

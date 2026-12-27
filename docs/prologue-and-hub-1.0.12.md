@@ -138,7 +138,7 @@ room in a tiny vault. Already generated vault chunks are not rebuilt.
 
 [1.0.12-dev JAR](jars/zerog-tweaks-1.21.1-1.0.12-dev.jar) ·
 [SHA256 checksums](jars/SHA256SUMS.txt) ·
-[Approved lore and original schematic](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/zero-g-tweaks-bundle/structures/concord_courier)
+[Approved lore and original schematic](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/zero-g-tweaks-bundle/structures/concord_courier)
 
 The isolated gallery test checked all eight authored cell layouts, the four
 actual add-on validator results and all ten safe room copies. Two isolated

@@ -29,7 +29,7 @@ Before enabling manufacturing, agree the equipment and exact ingot quantities fo
 
 The component contract checks the exact whitelist, gem exclusions, registration order, all 42 model-to-PNG bindings, names, group tags, native resolution, transparent padding, colour detail and built-JAR consistency. Full asset audit and clean build are required before delivery. Client visual approval is separate; no saves or hub regeneration is required for this additive ingredient batch.
 
-Source art/generator: [Design manufacturing components](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/manufacturing-components). Runtime registry: [1.21.x source](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/1.21.x/src/main/java/net/zerog/tweaks/registry/ZGManufacturingComponents.java).
+Source art/generator: [Design manufacturing components](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/manufacturing-components). Runtime registry: [1.21.x source](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/1.21.x/src/main/java/net/zerog/tweaks/registry/ZGManufacturingComponents.java).
 
 ## Delivery receipt
 

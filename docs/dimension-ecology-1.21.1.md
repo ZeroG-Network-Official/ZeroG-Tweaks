@@ -108,7 +108,7 @@ and installation do not launch the game or alter existing saves.
 
 ## Models, gallery and testing
 
-[Editable ecology projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/dimension-ecology-v1/blockbench):
+[Editable ecology projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/dimension-ecology-v1/blockbench):
 357 PNGs and 233 projects, in addition to the crystal revision's 96 PNGs/80
 projects. These are offline references/editable studies, not verified desktop
 imports or in-game visual approval.

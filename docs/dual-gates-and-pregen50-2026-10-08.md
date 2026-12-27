@@ -79,7 +79,7 @@ separate.
 4. Repeat with the ADMIN counterpart: its screen should say free admin travel,
    not require coal or consume player-gate energy.
 5. Inspect the remaining five pairs, machine GUIs, ports and lanes. Use the
-   [existing tier-by-tier building guide](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/gate-building-tiers-1.21.1.md)
+   [existing tier-by-tier building guide](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/gate-building-tiers-1.21.1.md)
    for exact part counts; the geometry was not redesigned.
 
 Server formation, transfer, menu-data and saved-chunk checks are distinct from

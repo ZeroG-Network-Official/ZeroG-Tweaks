@@ -46,4 +46,4 @@ Native artwork/UVs, four-frame metadata, all facings, source/pack/JAR identity a
 
 Pending: actual genetics, new serum/bee-data handling and server menus; FE/fluid buffers and the unfinished machine backends; functional hatch routing; earlier alveary lifespan/tank/tolerance and 27-frame progression.
 
-[Design sources and editable Blockbench projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/single-block-machines-v1) · [Locked artwork standard](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/art-direction-lock.md) · [Tweaks JAR](jars/zerog-tweaks-1.21.1-1.0.12-dev.jar) · [Orbital Bees JAR](jars/zerog-binnie-expansion-1.21.1-1.0.0.jar) · [Checksums](jars/SHA256SUMS.txt).
+[Design sources and editable Blockbench projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/single-block-machines-v1) · [Locked artwork standard](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/art-direction-lock.md) · [Tweaks JAR](jars/zerog-tweaks-1.21.1-1.0.12-dev.jar) · [Orbital Bees JAR](jars/zerog-binnie-expansion-1.21.1-1.0.0.jar) · [Checksums](jars/SHA256SUMS.txt).

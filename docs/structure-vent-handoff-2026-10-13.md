@@ -1,7 +1,7 @@
 # Next batch: owner structure references and vent clusters
 
 New reference contract on Design:
-[Planetary structure concepts](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/planetary-structure-concepts-2026-10-13.md).
+[Planetary structure concepts](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/planetary-structure-concepts-2026-10-13.md).
 This link is the intended publication destination; the file is currently local.
 
 Owner targets water-world bio-habitats, hot ring monoliths and icy outposts;

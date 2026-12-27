@@ -86,9 +86,9 @@ No new venom, thorns or acid damage is introduced by this update.
 
 - [1.0.11-dev JAR](jars/zerog-tweaks-1.21.1-1.0.11-dev.jar)
 - [SHA256SUMS.txt](jars/SHA256SUMS.txt)
-- [Original sources, generator and manifest on Design](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/planet-botany-v2)
-- [50 editable Blockbench projects with embedded textures](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/planet-botany-v2/blockbench)
-- [Minecraft 1.21.x code](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/1.21.x)
+- [Original sources, generator and manifest on Design](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/planet-botany-v2)
+- [50 editable Blockbench projects with embedded textures](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/planet-botany-v2/blockbench)
+- [Minecraft 1.21.x code](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/1.21.x)
 
 SHA256: `db022ac00cf3ff7c867e9734f096ee9c6a2a0ef7741cc7aeaf079ceac25e6ec4`.
 The clean production build and final artwork packaging build passed. All seven

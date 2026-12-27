@@ -3,7 +3,7 @@
 ## Local follow-up — multiblock reference
 
 After publishing the earlier collection commit, a new local guide was added:
-[in-game multiblock reference](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/multiblock-reference-guide.md). Press G in-world
+[in-game multiblock reference](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/multiblock-reference-guide.md). Press G in-world
 for the eight authored apiary layouts, Y=0 upward layer controls, 360° rotation,
 clickable coordinates and component quantities. Genetics/cryo are separate
 external modules by human choice; no socket substitutions or processing rules

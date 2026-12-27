@@ -322,4 +322,4 @@ were regenerated and checked. Server checks do not certify the client GUI or lig
 
 See also the preserved [Sol workflow](sol-build-workflow-2026-10-05.md),
 [machine/transport guide](sol-machines-and-transport-runtime.md), and
-[editable original source](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/storage-joinery-v1).
+[editable original source](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/storage-joinery-v1).

@@ -51,7 +51,7 @@ placement is added in this revision; no new Sky Glass identifiers are added.
 ## Latest repository work included
 
 This candidate incorporates upstream code through
-[`1f75e35e`](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/commit/1f75e35e65d7462c09c034c91e44bb52214e15ec),
+[`1f75e35e`](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/commit/1f75e35e65d7462c09c034c91e44bb52214e15ec),
 not only the new artwork:
 
 - Mossback: neutral Cerulon grazer, four styles, breeding/parent following,
@@ -86,9 +86,9 @@ Blockbench projects**. Most textures are newly authored 32×32 pixel art;
 Star Glass uses 64×64 frames. The historical collection and its hash roster are
 preserved, rather than presented as updated runtime evidence.
 
-- [New editable projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/crystals-amethyst-style-v2/blockbench)
-- [New local HTML gallery](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/crystals-amethyst-style-v2/review.html)
-- [Texture manifest and source generator](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/crystals-amethyst-style-v2)
+- [New editable projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/crystals-amethyst-style-v2/blockbench)
+- [New local HTML gallery](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/crystals-amethyst-style-v2/review.html)
+- [Texture manifest and source generator](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/crystals-amethyst-style-v2)
 
 PNG/GIF illustrations are offline asset references, not Minecraft or Blockbench
 screenshots. The Blockbench glass project displays frame zero; the game's

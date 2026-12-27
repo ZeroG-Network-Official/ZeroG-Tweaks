@@ -32,4 +32,4 @@ Clean build passed in43s (`20261011_064112_clean.log`). Asset checks found zero 
 
 The same-version `1.0.12-dev` JAR is installed with an old-JAR backup while Minecraft was closed. Dependencies, hub and player saves are unchanged. [Installation receipt](reports/impact-site-install-20261011.json) · [asset audit](reports/impact-site-assets-20261011.json) · [published JAR](jars/zerog-tweaks-1.21.1-1.0.12-dev-impact-site-20261011.jar). SHA256 `e6f556df71d556674871aa5cd2843fc571d8e1cec2ce439af183af675210461c`.
 
-Editable source: [Design generator](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/generate_impact_site.py). [Structure-route report](reports/impact-site-routes-20261011.json).
+Editable source: [Design generator](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/generate_impact_site.py). [Structure-route report](reports/impact-site-routes-20261011.json).

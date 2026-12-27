@@ -38,7 +38,7 @@ Broader seeds, all habitats, actual client appearance and full biological/resear
 
 Same-version `1.0.12-dev` installed with the preceding JAR backed up outside `mods` at `zerog-mod-backups/20261011-092718-UTC`. Dependencies and saves were untouched. Asset audit: zero errors; three manufacturing regressions passed. [Install receipt](reports/sunken-lab-install-20261011.json) · [Asset report](reports/sunken-lab-assets-20261011.json) · [Build JAR](jars/zerog-tweaks-1.21.1-1.0.12-dev-sunken-lab-20261011.jar).
 
-[Editable layout generator](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/generate_sunken_lab.py) · [route graph](reports/sunken-lab-routes-20261011.json).
+[Editable layout generator](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/generate_sunken_lab.py) · [route graph](reports/sunken-lab-routes-20261011.json).
 
 ## Next ruin: Sunken Relay
 

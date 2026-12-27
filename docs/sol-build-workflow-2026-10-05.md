@@ -156,7 +156,7 @@ The user approved both equipment palettes and A/C vegetation on 2026-10-05. Equi
 The approved concept sheet is not itself a game-ready atlas. The native rollout now supplies individual textures with transparency, animation metadata and matching runtime UV/resource layers. If a new appearance is not covered by the approved reference, request an example; unanswered changes remain pending rather than receiving an invented replacement.
 
 The newly fetched Design commit `844a6d44` locks the gradient/depth study and
-block-lighting/floating-item GIF references. Its [contributor art lock](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/art-direction-lock.md)
+block-lighting/floating-item GIF references. Its [contributor art lock](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/art-direction-lock.md)
 and exact six-tone named ramps are preserved; all newly generated native assets
 must stay consistent with those sources. Reference animations are not a claim
 that the same render has been captured inside the Minecraft client.

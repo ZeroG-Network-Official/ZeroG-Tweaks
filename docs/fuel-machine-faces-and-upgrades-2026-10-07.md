@@ -51,4 +51,4 @@ archived JAR checksums were regenerated without deleting previous releases or im
 
 Client approval remains required for matrix clicks, small-screen GUI scale, both inventory/catalogue sides and placed routing. Broader legacy upgrade effects are deliberately pending approved specifications. Transport waves/pulses, real gas definitions, advanced alveary research/biology, progression/ecology audit and exact survival costs remain separate TODO items.
 
-Runtime belongs on [1.21.x](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/1.21.x); guides, test receipts and JAR/checksums belong on [Docs](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Docs). No design artwork changes or unrelated-history merges are required for this batch.
+Runtime belongs on [1.21.x](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/1.21.x); guides, test receipts and JAR/checksums belong on [Docs](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Docs). No design artwork changes or unrelated-history merges are required for this batch.

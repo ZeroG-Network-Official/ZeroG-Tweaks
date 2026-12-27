@@ -14,7 +14,7 @@ All four mobs use `ZGGeoMobRenderer`, which previously attached `AutoGlowingGeoL
 
 Only the shared native mob renderer is changed. No texture, geometry, animation, armour, registry ID, dimension, save, shader configuration or hub layout is replaced. Version remains **1.0.12-dev**.
 
-Code commit: [ba544335](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/commit/ba544335), on `1.21.x`. Design and Released are unchanged.
+Code commit: [ba544335](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/commit/ba544335), on `1.21.x`. Design and Released are unchanged.
 
 ## Verification and limits
 

@@ -1,7 +1,7 @@
 # Sol lore gaps and next workflow
 
 Minecraft Java1.21.1 / NeoForge; candidate remains1.0.12-dev.
-Lore source: [Design lore guide](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/lore/README.md).
+Lore source: [Design lore guide](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/lore/README.md).
 
 ## Immediate lore batch
 

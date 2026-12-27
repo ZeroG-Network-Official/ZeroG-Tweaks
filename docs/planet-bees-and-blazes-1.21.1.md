@@ -54,7 +54,7 @@ existing chunks are not retrofitted. Eggs are available in the spawn-egg tab.
 
 ![All twelve families and matching hive/products](images/crystal-material-update-1.21.1/miniature_bees_uv_reference.png)
 
-[60 editable bee/hive/product projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/miniature-planet-bees-v1/blockbench).
+[60 editable bee/hive/product projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/miniature-planet-bees-v1/blockbench).
 The new revision supersedes the initial six ecology insect textures, retained
 only for provenance. Art follows the references but is not claimed to exactly
 match the concept's lighting or to be visually approved in-game.
@@ -78,7 +78,7 @@ visual, not frost-combat mechanics; Void-C does not simulate black-hole physics.
 Dropped/held rod items do not have a custom fullbright renderer or dynamic
 world-light effect. Comet shards/non-vanilla geometry remain a future design pass.
 
-[18 editable Blaze palette projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/planet-blazes-v1/blockbench)
+[18 editable Blaze palette projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/asset-collection-1.21.1/planet-blazes-v1/blockbench)
 are bind-pose studies; runtime orbit animation is inherited Minecraft code.
 
 ## Verification limits

@@ -13,15 +13,15 @@ crystal/metal artwork, budding growth, Star Glass, planet sands and newest
 Cerulon mobs/fluid/biomes. The historical design sections below remain intact;
 their older counts, screenshots and test results are not new candidate evidence.
 
-Current branch ownership: [code](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/1.21.x),
-[designs](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design),
-and [documentation](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Docs).
+Current branch ownership: [code](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/1.21.x),
+[designs](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design),
+and [documentation](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Docs).
 The original art/model bytes are retained. Six archived Java drafts from the
 historical collection roster are relocated to code/tools; the
-[migration inventory](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/branch-file-inventory.json)
+[migration inventory](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/branch-file-inventory.json)
 records their exact paths and all file-to-branch mappings.
 
-This update continues the [approved Tidewraith branch](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/codex/tidewraith-approved-mobs), combining the complete local design collection with tested equipment and Tidewraith Java integration. It is a development update, not a complete gameplay release. Images below are preserved design sheets and software previews, not Minecraft screenshots.
+This update continues the [approved Tidewraith branch](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/codex/tidewraith-approved-mobs), combining the complete local design collection with tested equipment and Tidewraith Java integration. It is a development update, not a complete gameplay release. Images below are preserved design sheets and software previews, not Minecraft screenshots.
 
 ## What is included
 
@@ -43,7 +43,7 @@ The combined showcase has **609 presentations across 12 categories**, including 
 
 ## Armour — fitted to the player
 
-![All twenty material families](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
+![All twenty material families](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
 
 The approved green-box design uses the Minecraft humanoid rig and close-fitting shells. Shoulder and wrist cuffs remain slim. Eye/mouth openings are transparent; forearms and hands stay exposed. Neutral arms are not spread, and medial leg-shell adjustments reduce neutral-pose z-fighting. The rejected orange-box bulky cages and floating chest pieces are excluded from the active collection.
 
@@ -51,7 +51,7 @@ Every family includes helmet, chestplate, leggings and boots, plus sword, pickax
 
 Astrium, Aurelion, Cerulite, Cobaltium, Cyrrium, Eidolite, Ferrox, Moonsteel, Nullifite, Olympium, Palladine, Photium, Pyrium, Radiantine, Ruskite, Salvium, Skarnite, Solvanite, Tectium and Wraithsteel.
 
-![Nullifite fitted armour study](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/nullifite/threequarter.png)
+![Nullifite fitted armour study](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/nullifite/threequarter.png)
 
 All 80 pieces are real Java armour items with equipment slots, durability, family repair ingredients and protection attributes. Right-click equip is tested across all 80. Eight matching full-set bonus portions are implemented:
 
@@ -72,7 +72,7 @@ Eight sets have 12-frame, 2.4-second animated-PNG studies: Nullifite, Moonsteel,
 
 ## ZeroG Bees — complete non-bee design stack
 
-![Frame and genetic inventory design reference](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Docs/docs/images/collection-gallery-1.21.1/bees-frames-and-genetics.png)
+![Frame and genetic inventory design reference](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Docs/docs/images/collection-gallery-1.21.1/bees-frames-and-genetics.png)
 
 This section packages the apiary ecosystem by use. It does not claim a finished Productive Bees add-on. Rejected bee entity designs are not restored; accepted vanilla Bedrock-style bees with space textures, original eyes/wings and suitable glow are still pending.
 
@@ -99,7 +99,7 @@ Products include astro honey; comet, meteor, molten, nebula, solar, stardust and
 
 Genetic/utility studies include the portable beealyzer, habitat locator, serum vial and trait serum. Held-tool projects cover aeronautic/basic/sturdy/magnetic scoops, the Apiarist wrench, bee smoker, copper/diamond grafters and alveary blueprint. The collection preserves held-item views; that alone does not prove first-person placement in Java.
 
-![Preserved Bees item sheet — inventory art, not worn armour](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Docs/docs/images/collection-gallery-1.21.1/bees-items-study.png)
+![Preserved Bees item sheet — inventory art, not worn armour](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Docs/docs/images/collection-gallery-1.21.1/bees-items-study.png)
 
 The Apiarist and Cosmic Apiarist outfits each have four wearable studies. Their inventory icons above are not a screenshot of their worn appearance. Functional controller/hatchery GUIs, frame/bee/comb/genetic slots, FE/fluid processing, recipe handling, outputs and export automation are **not implemented by this asset publication**.
 
@@ -111,25 +111,25 @@ The running source now also fixes ashfall, crater dust and snowpack to eight-lay
 
 ## Approved Tidewraith pair, other mobs and drops
 
-![Approved repaired-face non-boss](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/approved-tidewraith/docs/shattered-skies/abyssal-face-repair/updated_threequarter.png)
+![Approved repaired-face non-boss](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/approved-tidewraith/docs/shattered-skies/abyssal-face-repair/updated_threequarter.png)
 
-![Manta-mouth boss study](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/approved-tidewraith/docs/shattered-skies/tidewraith-concept/previews/tidewraith_concept_hero.png)
+![Manta-mouth boss study](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/approved-tidewraith/docs/shattered-skies/tidewraith-concept/previews/tidewraith_concept_hero.png)
 
 The repaired-face creature is the regular Tidewraith. The manta-mouth model is the boss, retaining its authored dimensions rather than applying six-times-player scaling. Geometry, UVs and source PNG bytes are preserved. Runtime includes the regular texture and four boss palettes (base, Abyssal, Pearl and Storm), each with its matching glow mask.
 
 Both eggs create the correct entity. The pair flies, periodically blinks, and triggers authored mouth motion on successful attacks. The boss has a boss bar and saved/clamped palette index. Testing stats are 30 health / 4 attack for the regular and 180 health / 8 attack for the boss; these are not final campaign balance. There are 19 imported authored clips, but controllers currently activate flight, blink and mouth-open only. Natural spawning, approved drops and campaign boss phases remain pending.
 
-Other creature studies, palettes, drops and aura sheets are retained as existing design work, not presented as newly approved or universally spawnable. The full names are in the [category inventory](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/README.md#catalogue-by-use).
+Other creature studies, palettes, drops and aura sheets are retained as existing design work, not presented as newly approved or universally spawnable. The full names are in the [category inventory](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/README.md#catalogue-by-use).
 
-![Thirty-eight coordinated egg studies](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/mobs/docs/zero-g-tweaks-bundle/blockbench/spawn_eggs/spawn_eggs_preview.png)
+![Thirty-eight coordinated egg studies](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/mobs/docs/zero-g-tweaks-bundle/blockbench/spawn_eggs/spawn_eggs_preview.png)
 
 ## Open and review
 
-- [Full Blockbench catalogue](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/ZeroG_Full_Collection_1_21_1.bbmodel)
-- [Twenty fitted armour sets](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/ZeroG_All_20_Armour.bbmodel)
-- [Apiary blocks](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiary_blocks.bbmodel), [items/frames](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiary_items_and_frames.bbmodel), [multiblocks](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiary_multiblocks.bbmodel), [Apiarist wearables](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiarist_wearables.bbmodel)
-- [Material blocks](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Material_blocks.bbmodel) and [items](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Material_items.bbmodel)
-- [Mob drops](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Mob_drops.bbmodel), [egg studies](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Spawn_eggs.bbmodel), [approved Tidewraith pair](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Approved_Tidewraith.bbmodel)
-- [HTML catalogue](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/review.html) — download/open locally; GitHub displays HTML source rather than running this page.
+- [Full Blockbench catalogue](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/ZeroG_Full_Collection_1_21_1.bbmodel)
+- [Twenty fitted armour sets](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/ZeroG_All_20_Armour.bbmodel)
+- [Apiary blocks](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiary_blocks.bbmodel), [items/frames](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiary_items_and_frames.bbmodel), [multiblocks](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiary_multiblocks.bbmodel), [Apiarist wearables](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Apiarist_wearables.bbmodel)
+- [Material blocks](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Material_blocks.bbmodel) and [items](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Material_items.bbmodel)
+- [Mob drops](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Mob_drops.bbmodel), [egg studies](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Spawn_eggs.bbmodel), [approved Tidewraith pair](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/Category_Approved_Tidewraith.bbmodel)
+- [HTML catalogue](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/review.html) — download/open locally; GitHub displays HTML source rather than running this page.
 
-Combined catalogue scenes are static layout previews. Open individual projects to play their clips. The full scene is texture-heavy; category files are lighter. The immutable snapshot has a hash roster for 1,381 files. The [runtime review](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md) records the server/client test scope, import exception and unfinished features. No CurseForge instance or user world is modified by publishing this branch.
+Combined catalogue scenes are static layout previews. Open individual projects to play their clips. The full scene is texture-heavy; category files are lighter. The immutable snapshot has a hash roster for 1,381 files. The [runtime review](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md) records the server/client test scope, import exception and unfinished features. No CurseForge instance or user world is modified by publishing this branch.

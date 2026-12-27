@@ -10,7 +10,7 @@ Verification: `20261011_145255_runWorkflowTests.log` passed all **23 required te
 
 ## Drafts requiring approval: 3, 7 and 8
 
-The owner authorized **draft for approval, do not activate**. [Review proposal on Design](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/review-proposals/selected-backlog-2026-10-11.md) contains:
+The owner authorized **draft for approval, do not activate**. [Review proposal on Design](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/review-proposals/selected-backlog-2026-10-11.md) contains:
 
 - Personal Codex milestone mapping for the five available trait families; no invented native lifespan/territory/mutation alleles.
 - Optional T5–T7 7×5×7 shells, exact 195-cell layout count, existing frame capacities retained, ownership and migration acceptance checks.

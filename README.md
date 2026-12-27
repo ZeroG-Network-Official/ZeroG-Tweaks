@@ -381,7 +381,7 @@ currently reuse the original filter-card icon; dedicated artwork is pending.
 [Fourteen newly pulled runtime commits](docs/contributor-reconciliation-2026-10-07.md)
 include Moonsteel facing, four Sol 3D armour sets, new Sol tools, mob-render repairs,
 Cinder Mites, gate launch/transition effects, stripping and sounds. The original
-[Sol HTML tracker](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/sol-build-tracker.html)
+[Sol HTML tracker](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/sol-build-tracker.html)
 and all previous galleries are preserved. Aresite shrines in Rustborn villages and
 localized Moon/Mars Codex pages are newly tracked lore gaps.
 
@@ -604,7 +604,7 @@ is still needed. Existing galleries, IDs and played saves remain intact.
 
 [Earlier same-version hotfix (preserved)](docs/jars/zerog-tweaks-1.21.1-1.0.12-dev.jar) ·
 [Checksums](docs/jars/SHA256SUMS.txt) ·
-[GUI design sources](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/alveary-controller-gui-v1).
+[GUI design sources](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/alveary-controller-gui-v1).
 
 ## The Signal: Courier Pod and hub inspection district
 
@@ -624,7 +624,7 @@ delivery; full survival gate-tier progression remains unfinished.
 
 [Download 1.0.12-dev](docs/jars/zerog-tweaks-1.21.1-1.0.12-dev.jar) ·
 [Checksums](docs/jars/SHA256SUMS.txt) ·
-[Design source](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/zero-g-tweaks-bundle/structures/concord_courier).
+[Design source](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/zero-g-tweaks-bundle/structures/concord_courier).
 
 ## Budding crops, tree fruits and fifty new planetary varieties
 
@@ -641,7 +641,7 @@ Existing registry IDs, the earlier galleries and previous downloads are retained
 
 [Download 1.0.11-dev](docs/jars/zerog-tweaks-1.21.1-1.0.11-dev.jar) ·
 [Checksums](docs/jars/SHA256SUMS.txt) ·
-[50 editable Blockbench projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/planet-botany-v2/blockbench).
+[50 editable Blockbench projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/planet-botany-v2/blockbench).
 Seven isolated server checks and eight packaged-asset audits passed. GPU visuals
 remain for player review. This publication does **not** replace an installed JAR
 or regenerate any existing world.
@@ -758,7 +758,7 @@ checks certify their stated server assertions, not the whole modpack.
 
 ![Preserved bee frames and genetics showcase](docs/images/collection-gallery-1.21.1/bees-frames-and-genetics.png)
 
-![Preserved fitted armour collection](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
+![Preserved fitted armour collection](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
 
 ### What is deliberately unfinished
 
@@ -797,7 +797,7 @@ effects, particle funnels and native-rendered lightning. Use **ZeroG Weather** o
 the title screen; defaults Off, with Low/High controls. No tornado damage or
 terrain destruction is introduced by these effects. Airless moons stay clear.
 
-[Original ZeroG Atmosphere 0.1 shader ZIP](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/raw/refs/heads/Design/docs/asset-collection-1.21.1/zero-g-realism-v1/ZeroG-Atmosphere-0.1.zip)
+[Original ZeroG Atmosphere 0.1 shader ZIP](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/raw/refs/heads/Design/docs/asset-collection-1.21.1/zero-g-realism-v1/ZeroG-Atmosphere-0.1.zip)
 adds ray-marched clouds, haze and subtle bloom, with quality presets and airless
 exceptions. Iris 1.8.12 + its required Sodium 0.6.13 NeoForge pair were installed
 locally with shaders disabled. **Shader syntax/link checks and normal JAR builds
@@ -867,47 +867,47 @@ Tweaks jars are backed up outside the mods folder, not permanently deleted.
 
 ## Illustrated collection and current implementation
 
-New update: [in-game multiblock reference guide](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/multiblock-reference-guide.md)
+New update: [in-game multiblock reference guide](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/multiblock-reference-guide.md)
 — press G for eight apiary layouts, layers from Y=0, 360° rotation, clickable
 part coordinates and quantities. Genetics/cryo are separate external modules;
 formation, world ghost placement and processing remain unfinished. This
 guide is included in the current `1.21.x` development jar.
 
-Start with the [illustrated armour, Bees, materials and mobs guide](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/current-collection-guide-1.21.1.md).
+Start with the [illustrated armour, Bees, materials and mobs guide](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/current-collection-guide-1.21.1.md).
 It groups the designs by use, lists every armour family and apiary tier, and
 distinguishes working Java features from asset-only studies and future updates.
 The older hashed collection README is preserved as a historical design snapshot;
-the illustrated guide and [runtime review](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md)
+the illustrated guide and [runtime review](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md)
 describe the newer implementation.
 
-![Vanilla-fitting twenty-material armour collection](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
+![Vanilla-fitting twenty-material armour collection](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
 
-![Bees frame, analyzer and genetic item studies](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Docs/docs/images/collection-gallery-1.21.1/bees-frames-and-genetics.png)
+![Bees frame, analyzer and genetic item studies](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Docs/docs/images/collection-gallery-1.21.1/bees-frames-and-genetics.png)
 
-![Approved non-boss Tidewraith, repaired face](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/approved-tidewraith/docs/shattered-skies/abyssal-face-repair/updated_threequarter.png)
+![Approved non-boss Tidewraith, repaired face](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/approved-tidewraith/docs/shattered-skies/abyssal-face-repair/updated_threequarter.png)
 
 Images are design sheets/software previews, not in-world screenshots. Twelve
 isolated server tests and the client model/animation/texture upload check passed
 on earlier snapshots; these are historical results, not tests of 1.0.1-dev.
 The complete mod, HD worn-armour mapping and Bees gameplay are not finished.
 
-See [verification and reproducible test commands](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/verification-1.21.1.md)
+See [verification and reproducible test commands](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/verification-1.21.1.md)
 for the exact test scope, normal build hash and remaining checks.
 
 ## Complete Blockbench design collection — Minecraft 1.21.1
 
-The [collection guide](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/README.md) continues the design documentation from [`codex/tidewraith-approved-mobs`](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/codex/tidewraith-approved-mobs). The collection remains a **design snapshot**, not proof of in-game rendering. A separate gameplay pass converts 80 armour pieces and 100 material tools into real equipment and adds the approved spawnable Tidewraith pair. Twelve isolated server tests pass, including actual spawn-egg use. See the [runtime review](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md) for completed code, tests and remaining review limits. This branch is a development update; no new release has been installed.
+The [collection guide](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/README.md) continues the design documentation from [`codex/tidewraith-approved-mobs`](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/codex/tidewraith-approved-mobs). The collection remains a **design snapshot**, not proof of in-game rendering. A separate gameplay pass converts 80 armour pieces and 100 material tools into real equipment and adds the approved spawnable Tidewraith pair. Twelve isolated server tests pass, including actual spawn-egg use. See the [runtime review](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/local-runtime-review-1.21.1.md) for completed code, tests and remaining review limits. This branch is a development update; no new release has been installed.
 
 The full scene contains **609 model presentations** across 12 categories, including block-inventory duplicates and palette/style variants—not 609 distinct registered items or mobs. It includes 38 spawn-egg studies and 65 mob-drop models, with separate category showcases for lighter review.
 
-- [Open the full Blockbench showcase](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/ZeroG_Full_Collection_1_21_1.bbmodel): categorized armour, apiary blocks/items, multiblocks, materials, mobs, drops and spawn-egg studies. Individual projects retain their animation clips.
-- [Browse the HTML collection](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/review.html) locally, or read the [hashed inventory](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/catalog.json).
+- [Open the full Blockbench showcase](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/showcases/ZeroG_Full_Collection_1_21_1.bbmodel): categorized armour, apiary blocks/items, multiblocks, materials, mobs, drops and spawn-egg studies. Individual projects retain their animation clips.
+- [Browse the HTML collection](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/review.html) locally, or read the [hashed inventory](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/asset-collection-1.21.1/catalog.json).
 - **20 green-box vanilla-fitting armour sets**, using the material colours and surface styles from the supplied lineup. The rejected orange-box visor cages, bulky stacked plates and floating chest details are excluded from this collection. Faces, forearms and hands remain visible. Eight sets include animated-PNG studies and separate glow masks; equipment renderer support remains future work.
 - **ZeroG Bees designs:** 85 block models, 65 standalone items plus block-inventory views, 19 frame designs, 8 multiblock assemblies and Apiarist/Cosmic wearable studies. Includes machines, genetics tools, serums, jelly, controllers, casing/tier structures and held-tool projects. Accepted bee entity models are still pending; rejected earlier bees are not restored.
 - **Materials:** 39 families, 94 ore/storage blocks and 71 inventory models covering ingots, raw materials, nuggets, dusts, gems, crystals and fuels. The material pack preserves the original pixel art enlarged with nearest-neighbour sampling; it is not newly painted HD detail.
 - **Mobs, eggs and drops:** immutable committed creature/style studies, coordinated egg models, drop items, reference sheets and aura studies. The approved repaired-face Tidewraith is the non-boss; the manta-mouth design is the boss and retains its authored size. Historical Tidewraith files are archived but omitted from the active showcase. The local runtime now includes both approved models, flight/eye/mouth clips, five unchanged texture palettes with glow masks, and working eggs. Natural spawning, campaign boss phases and approved drops remain unfinished.
 
-![Twenty green-box vanilla-fitting material armour sets](https://raw.githubusercontent.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
+![Twenty green-box vanilla-fitting material armour sets](https://raw.githubusercontent.com/ZeroG-Network-Official/ZeroG-Tweaks/Design/docs/asset-collection-1.21.1/armour/lineup.png)
 
 ### Future collection updates
 
@@ -923,14 +923,14 @@ planned features, not claims of completion.
 
 | Branch | Contents |
 | --- | --- |
-| [`1.21.x`](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/1.21.x) | Minecraft 1.21.1 development code, runtime resources, Gradle and tests. |
-| [`Design`](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design) | Blockbench projects, textures, concepts, sheets, collections and art generators. Independent history. |
-| [`Docs`](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Docs) | Illustrated documentation, guides, images, jars and checksums. Independent history. |
-| [`Released`](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Released) | Shipped code only; no direct commits or pushes. |
+| [`1.21.x`](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/1.21.x) | Minecraft 1.21.1 development code, runtime resources, Gradle and tests. |
+| [`Design`](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design) | Blockbench projects, textures, concepts, sheets, collections and art generators. Independent history. |
+| [`Docs`](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Docs) | Illustrated documentation, guides, images, jars and checksums. Independent history. |
+| [`Released`](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Released) | Shipped code only; no direct commits or pushes. |
 
 Older branches remain untouched. Never merge the Design/Docs histories into code
 or vice versa. Full migration details are in the
-[branch publication record](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Docs/docs/branch-publication.md).
+[branch publication record](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Docs/docs/branch-publication.md).
 
 ## Historical content summary (superseded counts)
 
@@ -1010,7 +1010,7 @@ The Ingredients tab now includes **21 dimension-metal cogs and 21 compressed pla
 
 ![Planetary cogs and compressed plates](docs/images/manufacturing-components-20261011.png)
 
-[Component IDs, metal families, verification and pending manufacturing rules](docs/manufacturing-components-2026-10-11.md) · [Editable source artwork and generator](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/manufacturing-components)
+[Component IDs, metal families, verification and pending manufacturing rules](docs/manufacturing-components-2026-10-11.md) · [Editable source artwork and generator](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/manufacturing-components)
 
 ## Administrator travel and inspection
 

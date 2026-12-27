@@ -32,4 +32,4 @@ Clean build passed in44s (`20261011_091155_clean.log`). Asset audit:8021models,1
 
 The same-version `1.0.12-dev` JAR is installed with an old-JAR backup, while Minecraft was closed. Hub, player saves and dependencies are preserved. [Installation receipt](reports/buried-observatory-install-20261011.json) · [asset audit](reports/buried-observatory-assets-20261011.json) · [published JAR](jars/zerog-tweaks-1.21.1-1.0.12-dev-buried-observatory-20261011.jar). SHA256 `8d89f1900cc840c0e22fa918963ff032834f4174531054eb5ea6bf6f832ab1e0`.
 
-[Editable generator](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/generate_buried_observatory.py) · [route graph](reports/buried-observatory-routes-20261011.json).
+[Editable generator](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/wasteland-ruins/generate_buried_observatory.py) · [route graph](reports/buried-observatory-routes-20261011.json).

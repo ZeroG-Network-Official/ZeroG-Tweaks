@@ -103,6 +103,6 @@ collision dimensions remain 0.6 × 1.95 blocks. Visual clipping, emissive appear
 all-world village distribution and Iris/Sodium client rendering still need player
 review. No existing player save is edited by the isolated test/export workflow.
 
-[Editable Design source models and sheets](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/zero-g-tweaks-bundle/blockbench/villagers)
+[Editable Design source models and sheets](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/zero-g-tweaks-bundle/blockbench/villagers)
  · [Preserved 1.0.7 crops/caves/liquids guide](crops-caves-liquids-1.0.7.md)
  · [Full planetary/gate/apiary field guide](planet-generation-1.0.6.md)

@@ -97,13 +97,13 @@ has a domed roof, and its old Prismling structure spawn override is removed.
 
 ## Locked art standard and transport next stage
 
-The [shared art-direction lock](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/art-direction-lock.md)
+The [shared art-direction lock](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/art-direction-lock.md)
 records the approved A/C palettes, hue-shifted shading, centred readable sprites,
 wet/dry farmland distinction, no ores in dirt, selective glow, and the requirement
 that inventory and placed artwork agree. It includes an explicit Claude handoff
 and evidence requirements so generators cannot silently restore old placeholders.
 
-The supplied [transport reference and implementation plan](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/transport-next-stage)
+The supplied [transport reference and implementation plan](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/transport-next-stage)
 are archived unchanged on Design. Six tier families, ports, cells and Null Links
 are the next stage, not new working networks in this JAR. Capability names and
 generated models alone do not establish interoperability or functional transfer.
@@ -127,5 +127,5 @@ remaining old item are **not** advertised as fully re-authored.
 
 [Download current 1.0.12-dev](jars/zerog-tweaks-1.21.1-1.0.12-dev.jar) ·
 [SHA256 checksums](jars/SHA256SUMS.txt) ·
-[Native source and editable projects](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/art-rollout-v3) ·
-[GUI specification, provenance and generator](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/tree/Design/docs/alveary-controller-gui-v1).
+[Native source and editable projects](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/art-rollout-v3) ·
+[GUI specification, provenance and generator](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/tree/Design/docs/alveary-controller-gui-v1).

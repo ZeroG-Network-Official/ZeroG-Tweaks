@@ -28,7 +28,7 @@ sets keep vanilla-fit geometry. No other shells are reactivated.
 
 ## Sol tracker and remaining lore
 
-[The Design HTML](https://github.com/ZeroG-Network-PTY-LTD/ZeroG-Tweaks/blob/Design/docs/sol-build-tracker.html)
+[The Design HTML](https://github.com/ZeroG-Network-Official/ZeroG-Tweaks/blob/Design/docs/sol-build-tracker.html)
 was last changed by `8a37d472`. Its authored count is **32 of 42 done**.
 The local Design checkout also received its matching generators and trackers,
 without merging Design history into code.
